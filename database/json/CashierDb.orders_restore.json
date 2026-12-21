@@ -1,0 +1,1281 @@
+[{
+  "_id": "dec261f7-9e59-4237-99ce-985230ea5613",
+  "OrderId": "dec261f7-9e59-4237-99ce-985230ea5613",
+  "ReceiptNumber": "HD-20261022-DEC261F79E59423799CE985230EA5613",
+  "PaidAt": "2026-10-22T23:45:25.4838316+07:00",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "ShiftId": "CA-20261022-2343",
+  "Lines": [
+    {
+      "LineId": "c2804716-3d77-4e48-8af3-e60e713eaa46",
+      "ProductId": "CA-PHE-SUA",
+      "ProductName": "Cà phê sữa",
+      "BasePrice": {
+        "$numberDecimal": "30000"
+      },
+      "Options": [
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "M",
+          "ChoiceName": "Vừa (M)",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        }
+      ],
+      "Quantity": 1
+    },
+    {
+      "LineId": "75837f6f-fc21-4030-b045-e67a1d5f6153",
+      "ProductId": "MACCHIATO",
+      "ProductName": "Caramel Macchiato",
+      "BasePrice": {
+        "$numberDecimal": "40000"
+      },
+      "Options": [
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "M",
+          "ChoiceName": "Vừa (M)",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        }
+      ],
+      "Quantity": 1
+    }
+  ],
+  "Promotion": null,
+  "Subtotal": {
+    "$numberDecimal": "70000"
+  },
+  "Discount": {
+    "$numberDecimal": "0"
+  },
+  "Payable": {
+    "$numberDecimal": "70000"
+  },
+  "PaymentMethod": "Cash",
+  "AmountReceived": {
+    "$numberDecimal": "70000"
+  },
+  "Change": {
+    "$numberDecimal": "0"
+  },
+  "IsDemo": false
+},
+{
+  "_id": "fa3322d4-cb2d-4777-ae52-95bd1fc35a11",
+  "OrderId": "fa3322d4-cb2d-4777-ae52-95bd1fc35a11",
+  "ReceiptNumber": "HD-20261023-FA3322D4CB2D4777AE5295BD1FC35A11",
+  "PaidAt": "2026-10-23T00:03:15.1638518+07:00",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "ShiftId": "CA-20261023-0002",
+  "Lines": [
+    {
+      "LineId": "f17e9430-c95e-4fe8-9516-5c666678eac4",
+      "ProductId": "MACCHIATO",
+      "ProductName": "Caramel Macchiato",
+      "BasePrice": {
+        "$numberDecimal": "40000"
+      },
+      "Options": [
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "M",
+          "ChoiceName": "Vừa (M)",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        }
+      ],
+      "Quantity": 1
+    },
+    {
+      "LineId": "eb1a59a3-f216-461c-909b-e2940892d22b",
+      "ProductId": "KHOAI",
+      "ProductName": "Khoai tây chiên",
+      "BasePrice": {
+        "$numberDecimal": "25000"
+      },
+      "Options": [],
+      "Quantity": 1
+    }
+  ],
+  "Promotion": null,
+  "Subtotal": {
+    "$numberDecimal": "65000"
+  },
+  "Discount": {
+    "$numberDecimal": "0"
+  },
+  "Payable": {
+    "$numberDecimal": "65000"
+  },
+  "PaymentMethod": "Cash",
+  "AmountReceived": {
+    "$numberDecimal": "65000"
+  },
+  "Change": {
+    "$numberDecimal": "0"
+  },
+  "IsDemo": false
+},
+{
+  "_id": "8b94deae-41a9-49ad-9bf3-70c86a8fea7b",
+  "OrderId": "8b94deae-41a9-49ad-9bf3-70c86a8fea7b",
+  "ReceiptNumber": "HD-20261023-8B94DEAE41A949AD9BF370C86A8FEA7B",
+  "PaidAt": "2026-10-23T03:38:01.8432050+07:00",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "ShiftId": "CA-20261023-0201",
+  "Lines": [
+    {
+      "LineId": "63e017ff-6258-424f-a27f-840620ad30ed",
+      "ProductId": "CA-PHE-DEN",
+      "ProductName": "Cà phê đen",
+      "BasePrice": {
+        "$numberDecimal": "25000"
+      },
+      "Options": [],
+      "Quantity": 1
+    },
+    {
+      "LineId": "57985460-c04f-45ca-a988-c63be2bb269e",
+      "ProductId": "BURGER",
+      "ProductName": "Burger bò",
+      "BasePrice": {
+        "$numberDecimal": "45000"
+      },
+      "Options": [
+        {
+          "GroupId": "THEM",
+          "GroupName": "Thêm nhân",
+          "ChoiceId": "PHO-MAI",
+          "ChoiceName": "Phô mai",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        },
+        {
+          "GroupId": "THEM",
+          "GroupName": "Thêm nhân",
+          "ChoiceId": "TRUNG",
+          "ChoiceName": "Trứng",
+          "ExtraPrice": {
+            "$numberDecimal": "7000"
+          }
+        }
+      ],
+      "Quantity": 1
+    }
+  ],
+  "Promotion": null,
+  "Subtotal": {
+    "$numberDecimal": "82000"
+  },
+  "Discount": {
+    "$numberDecimal": "0"
+  },
+  "Payable": {
+    "$numberDecimal": "82000"
+  },
+  "PaymentMethod": "BankTransfer",
+  "AmountReceived": {
+    "$numberDecimal": "82000"
+  },
+  "Change": {
+    "$numberDecimal": "0"
+  },
+  "IsDemo": false
+},
+{
+  "_id": "06510f6b-4187-481c-8670-dfe975b2ce36",
+  "OrderId": "06510f6b-4187-481c-8670-dfe975b2ce36",
+  "ReceiptNumber": "HD-20261023-06510F6B4187481C8670DFE975B2CE36",
+  "PaidAt": "2026-10-23T00:13:35.9632177+07:00",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "ShiftId": "CA-20261023-0013",
+  "Lines": [
+    {
+      "LineId": "43551fe8-1cab-4176-9f0c-a5c49e7bbe93",
+      "ProductId": "TRA-DAO",
+      "ProductName": "Trà đào",
+      "BasePrice": {
+        "$numberDecimal": "30000"
+      },
+      "Options": [],
+      "Quantity": 1
+    },
+    {
+      "LineId": "b8e9de03-e8ba-4c79-a6b1-06bc995eb7de",
+      "ProductId": "TRA-SUA",
+      "ProductName": "Trà sữa",
+      "BasePrice": {
+        "$numberDecimal": "35000"
+      },
+      "Options": [
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "M",
+          "ChoiceName": "Vừa (M)",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        },
+        {
+          "GroupId": "TOPPING",
+          "GroupName": "Topping",
+          "ChoiceId": "KEM",
+          "ChoiceName": "Kem sữa",
+          "ExtraPrice": {
+            "$numberDecimal": "7000"
+          }
+        }
+      ],
+      "Quantity": 1
+    },
+    {
+      "LineId": "a198aaf0-1af7-4301-ad57-46067241122a",
+      "ProductId": "TRA-CHANH",
+      "ProductName": "Trà chanh",
+      "BasePrice": {
+        "$numberDecimal": "25000"
+      },
+      "Options": [],
+      "Quantity": 1
+    }
+  ],
+  "Promotion": null,
+  "Subtotal": {
+    "$numberDecimal": "97000"
+  },
+  "Discount": {
+    "$numberDecimal": "0"
+  },
+  "Payable": {
+    "$numberDecimal": "97000"
+  },
+  "PaymentMethod": "BankTransfer",
+  "AmountReceived": {
+    "$numberDecimal": "97000"
+  },
+  "Change": {
+    "$numberDecimal": "0"
+  },
+  "IsDemo": false
+},
+{
+  "_id": "7bbc6ec5-5e8e-4c13-8d35-7fe4d8a2f559",
+  "OrderId": "7bbc6ec5-5e8e-4c13-8d35-7fe4d8a2f559",
+  "ReceiptNumber": "HD-20261106-7BBC6EC55E8E4C138D357FE4D8A2F559",
+  "PaidAt": "2026-11-06T14:35:29.6920190+07:00",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "ShiftId": "CA-20261106-1433",
+  "Lines": [
+    {
+      "LineId": "c78961ad-685a-4e4f-b3bc-8eb0f9513ba1",
+      "ProductId": "MON-07",
+      "ProductName": "Burger bò",
+      "BasePrice": {
+        "$numberDecimal": "45000"
+      },
+      "Options": [
+        {
+          "GroupId": "THEM",
+          "GroupName": "Thêm nhân",
+          "ChoiceId": "PHO-MAI",
+          "ChoiceName": "Phô mai",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        },
+        {
+          "GroupId": "THEM",
+          "GroupName": "Thêm nhân",
+          "ChoiceId": "TRUNG",
+          "ChoiceName": "Trứng",
+          "ExtraPrice": {
+            "$numberDecimal": "7000"
+          }
+        }
+      ],
+      "Quantity": 1
+    },
+    {
+      "LineId": "1d255176-0c56-4c75-93bc-295237a3d88d",
+      "ProductId": "MON-01",
+      "ProductName": "Cà phê đen",
+      "BasePrice": {
+        "$numberDecimal": "25000"
+      },
+      "Options": [],
+      "Quantity": 1
+    }
+  ],
+  "Promotion": null,
+  "Subtotal": {
+    "$numberDecimal": "82000"
+  },
+  "Discount": {
+    "$numberDecimal": "0"
+  },
+  "Payable": {
+    "$numberDecimal": "82000"
+  },
+  "PaymentMethod": "Cash",
+  "AmountReceived": {
+    "$numberDecimal": "82000"
+  },
+  "Change": {
+    "$numberDecimal": "0"
+  },
+  "IsDemo": false
+},
+{
+  "_id": "a4e5041e-a5ef-43e5-86cf-7985efff1eb2",
+  "OrderId": "a4e5041e-a5ef-43e5-86cf-7985efff1eb2",
+  "ReceiptNumber": "HD-20261030-A4E5041EA5EF43E586CF7985EFFF1EB2",
+  "PaidAt": "2026-10-30T20:05:48.0369920+07:00",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "ShiftId": "CA-20261030-1959",
+  "Lines": [
+    {
+      "LineId": "531fe8fe-95d8-4a7a-a9c7-051248b9b643",
+      "ProductId": "MON-07",
+      "ProductName": "Burger bò",
+      "BasePrice": {
+        "$numberDecimal": "45000"
+      },
+      "Options": [
+        {
+          "GroupId": "THEM",
+          "GroupName": "Thêm nhân",
+          "ChoiceId": "PHO-MAI",
+          "ChoiceName": "Phô mai",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        },
+        {
+          "GroupId": "THEM",
+          "GroupName": "Thêm nhân",
+          "ChoiceId": "TRUNG",
+          "ChoiceName": "Trứng",
+          "ExtraPrice": {
+            "$numberDecimal": "7000"
+          }
+        }
+      ],
+      "Quantity": 1
+    },
+    {
+      "LineId": "1a9672a0-7eea-4f36-beb0-aab1b75cde90",
+      "ProductId": "MON-08",
+      "ProductName": "Khoai tây chiên",
+      "BasePrice": {
+        "$numberDecimal": "25000"
+      },
+      "Options": [],
+      "Quantity": 1
+    },
+    {
+      "LineId": "3e293794-727d-4ead-b2f3-ae788e338da9",
+      "ProductId": "MON-55",
+      "ProductName": "Pepsi + Coca",
+      "BasePrice": {
+        "$numberDecimal": "30000"
+      },
+      "Options": [
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "L",
+          "ChoiceName": "Lớn (L)",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        }
+      ],
+      "Quantity": 1
+    }
+  ],
+  "Promotion": null,
+  "Subtotal": {
+    "$numberDecimal": "117000"
+  },
+  "Discount": {
+    "$numberDecimal": "0"
+  },
+  "Payable": {
+    "$numberDecimal": "117000"
+  },
+  "PaymentMethod": "Cash",
+  "AmountReceived": {
+    "$numberDecimal": "117000"
+  },
+  "Change": {
+    "$numberDecimal": "0"
+  },
+  "IsDemo": false
+},
+{
+  "_id": "450634f6-3a12-4887-82ca-05fe06ac66c3",
+  "OrderId": "450634f6-3a12-4887-82ca-05fe06ac66c3",
+  "ReceiptNumber": "HD-20261106-450634F63A12488782CA05FE06AC66C3",
+  "PaidAt": "2026-11-06T14:36:37.2792737+07:00",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "ShiftId": "CA-20261106-1433",
+  "Lines": [
+    {
+      "LineId": "8f6f81fa-cd81-4993-8eb9-13262d571e29",
+      "ProductId": "MON-02",
+      "ProductName": "Cà phê sữa",
+      "BasePrice": {
+        "$numberDecimal": "30000"
+      },
+      "Options": [
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "L",
+          "ChoiceName": "Lớn (L)",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        }
+      ],
+      "Quantity": 1
+    },
+    {
+      "LineId": "7071e1ef-d4b3-44fd-92a6-e528f357a7a1",
+      "ProductId": "MON-14",
+      "ProductName": "Matcha latte",
+      "BasePrice": {
+        "$numberDecimal": "40000"
+      },
+      "Options": [
+        {
+          "GroupId": "ICE",
+          "GroupName": "Lượng đá",
+          "ChoiceId": "LESS",
+          "ChoiceName": "Ít đá",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        },
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "L",
+          "ChoiceName": "Lớn (L)",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        },
+        {
+          "GroupId": "SUGAR",
+          "GroupName": "Đường",
+          "ChoiceId": "70",
+          "ChoiceName": "70% đường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        }
+      ],
+      "Quantity": 1
+    }
+  ],
+  "Promotion": null,
+  "Subtotal": {
+    "$numberDecimal": "80000"
+  },
+  "Discount": {
+    "$numberDecimal": "0"
+  },
+  "Payable": {
+    "$numberDecimal": "80000"
+  },
+  "PaymentMethod": "BankTransfer",
+  "AmountReceived": {
+    "$numberDecimal": "80000"
+  },
+  "Change": {
+    "$numberDecimal": "0"
+  },
+  "IsDemo": false
+},
+{
+  "_id": "97cd5c61-41b3-49ab-bdbe-ec04e8270805",
+  "OrderId": "97cd5c61-41b3-49ab-bdbe-ec04e8270805",
+  "ReceiptNumber": "HD-20261111-97CD5C6141B349ABBDBEEC04E8270805",
+  "PaidAt": "2026-11-11T16:10:05.1106490+07:00",
+  "StaffId": "TN02",
+  "StaffName": "Phạm Ngọc Thảo Chi",
+  "ShiftId": "CA-20261111-1555",
+  "Lines": [
+    {
+      "LineId": "cd8a87f6-d4a3-4764-9e9d-b3139f8e339c",
+      "ProductId": "MON-03",
+      "ProductName": "Caramel Macchiato",
+      "BasePrice": {
+        "$numberDecimal": "40000"
+      },
+      "Options": [
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "L",
+          "ChoiceName": "Lớn (L)",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        }
+      ],
+      "Quantity": 1
+    },
+    {
+      "LineId": "f3775ab6-06ac-4c52-976e-55802ab24488",
+      "ProductId": "MON-80",
+      "ProductName": "Waffle mật ong bơ",
+      "BasePrice": {
+        "$numberDecimal": "42000"
+      },
+      "Options": [
+        {
+          "GroupId": "ADDON",
+          "GroupName": "Ăn kèm",
+          "ChoiceId": "FRUIT",
+          "ChoiceName": "Trái cây tươi",
+          "ExtraPrice": {
+            "$numberDecimal": "12000"
+          }
+        },
+        {
+          "GroupId": "ADDON",
+          "GroupName": "Ăn kèm",
+          "ChoiceId": "ICECREAM",
+          "ChoiceName": "Kem vani",
+          "ExtraPrice": {
+            "$numberDecimal": "10000"
+          }
+        }
+      ],
+      "Quantity": 1
+    }
+  ],
+  "Promotion": null,
+  "Subtotal": {
+    "$numberDecimal": "109000"
+  },
+  "Discount": {
+    "$numberDecimal": "0"
+  },
+  "Payable": {
+    "$numberDecimal": "109000"
+  },
+  "PaymentMethod": "BankTransfer",
+  "AmountReceived": {
+    "$numberDecimal": "109000"
+  },
+  "Change": {
+    "$numberDecimal": "0"
+  },
+  "IsDemo": false
+},
+{
+  "_id": "259c696f-3cb3-4db2-b3ac-42505274028f",
+  "OrderId": "259c696f-3cb3-4db2-b3ac-42505274028f",
+  "ReceiptNumber": "HD-20261106-259C696F3CB34DB2B3AC42505274028F",
+  "PaidAt": "2026-11-06T14:37:49.5016004+07:00",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "ShiftId": "CA-20261106-1433",
+  "Lines": [
+    {
+      "LineId": "93b24afa-58ca-4d8a-9f0d-857bf85a0f60",
+      "ProductId": "MON-12",
+      "ProductName": "Americano",
+      "BasePrice": {
+        "$numberDecimal": "30000"
+      },
+      "Options": [
+        {
+          "GroupId": "ICE",
+          "GroupName": "Lượng đá",
+          "ChoiceId": "NORMAL",
+          "ChoiceName": "Bình thường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        },
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "L",
+          "ChoiceName": "Lớn (L)",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        },
+        {
+          "GroupId": "SUGAR",
+          "GroupName": "Đường",
+          "ChoiceId": "100",
+          "ChoiceName": "100% đường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        }
+      ],
+      "Quantity": 1
+    },
+    {
+      "LineId": "db02cd8e-f704-464c-af02-6c2345a235ca",
+      "ProductId": "MON-20",
+      "ProductName": "Latte",
+      "BasePrice": {
+        "$numberDecimal": "42000"
+      },
+      "Options": [
+        {
+          "GroupId": "ICE",
+          "GroupName": "Lượng đá",
+          "ChoiceId": "NORMAL",
+          "ChoiceName": "Bình thường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        },
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "L",
+          "ChoiceName": "Lớn (L)",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        },
+        {
+          "GroupId": "SUGAR",
+          "GroupName": "Đường",
+          "ChoiceId": "70",
+          "ChoiceName": "70% đường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        }
+      ],
+      "Quantity": 1
+    }
+  ],
+  "Promotion": null,
+  "Subtotal": {
+    "$numberDecimal": "82000"
+  },
+  "Discount": {
+    "$numberDecimal": "0"
+  },
+  "Payable": {
+    "$numberDecimal": "82000"
+  },
+  "PaymentMethod": "Cash",
+  "AmountReceived": {
+    "$numberDecimal": "82000"
+  },
+  "Change": {
+    "$numberDecimal": "0"
+  },
+  "IsDemo": false
+},
+{
+  "_id": "ef626285-51ba-42f8-8392-c65c72283a26",
+  "OrderId": "ef626285-51ba-42f8-8392-c65c72283a26",
+  "ReceiptNumber": "HD-20261030-EF62628551BA42F88392C65C72283A26",
+  "PaidAt": "2026-10-30T20:03:34.5938183+07:00",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "ShiftId": "CA-20261030-1959",
+  "Lines": [
+    {
+      "LineId": "679427e0-d806-4dfb-aee5-0a2de59d0eda",
+      "ProductId": "MON-14",
+      "ProductName": "Matcha latte",
+      "BasePrice": {
+        "$numberDecimal": "40000"
+      },
+      "Options": [
+        {
+          "GroupId": "ICE",
+          "GroupName": "Lượng đá",
+          "ChoiceId": "NORMAL",
+          "ChoiceName": "Bình thường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        },
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "L",
+          "ChoiceName": "Lớn (L)",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        },
+        {
+          "GroupId": "SUGAR",
+          "GroupName": "Đường",
+          "ChoiceId": "50",
+          "ChoiceName": "50% đường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        }
+      ],
+      "Quantity": 1
+    },
+    {
+      "LineId": "83b0a5f2-bcec-4d0e-abe0-cfba5fe7a143",
+      "ProductId": "MON-31",
+      "ProductName": "Trà dâu",
+      "BasePrice": {
+        "$numberDecimal": "35000"
+      },
+      "Options": [
+        {
+          "GroupId": "ICE",
+          "GroupName": "Lượng đá",
+          "ChoiceId": "NORMAL",
+          "ChoiceName": "Bình thường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        },
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "L",
+          "ChoiceName": "Lớn (L)",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        },
+        {
+          "GroupId": "SUGAR",
+          "GroupName": "Đường",
+          "ChoiceId": "100",
+          "ChoiceName": "100% đường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        }
+      ],
+      "Quantity": 1
+    },
+    {
+      "LineId": "5ff45928-db4a-464b-bddb-439991d151dc",
+      "ProductId": "MON-29",
+      "ProductName": "Trà ô long sữa",
+      "BasePrice": {
+        "$numberDecimal": "39000"
+      },
+      "Options": [
+        {
+          "GroupId": "ICE",
+          "GroupName": "Lượng đá",
+          "ChoiceId": "LESS",
+          "ChoiceName": "Ít đá",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        },
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "L",
+          "ChoiceName": "Lớn (L)",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        },
+        {
+          "GroupId": "SUGAR",
+          "GroupName": "Đường",
+          "ChoiceId": "70",
+          "ChoiceName": "70% đường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        },
+        {
+          "GroupId": "TOPPING",
+          "GroupName": "Topping",
+          "ChoiceId": "PEARL",
+          "ChoiceName": "Trân châu đen",
+          "ExtraPrice": {
+            "$numberDecimal": "7000"
+          }
+        }
+      ],
+      "Quantity": 1
+    }
+  ],
+  "Promotion": null,
+  "Subtotal": {
+    "$numberDecimal": "136000"
+  },
+  "Discount": {
+    "$numberDecimal": "0"
+  },
+  "Payable": {
+    "$numberDecimal": "136000"
+  },
+  "PaymentMethod": "Cash",
+  "AmountReceived": {
+    "$numberDecimal": "136000"
+  },
+  "Change": {
+    "$numberDecimal": "0"
+  },
+  "IsDemo": false
+},
+{
+  "_id": "16f02193-6ed8-47a8-927c-e8427e3f713e",
+  "OrderId": "16f02193-6ed8-47a8-927c-e8427e3f713e",
+  "ReceiptNumber": "HD-20261030-16F021936ED847A8927CE8427E3F713E",
+  "PaidAt": "2026-10-30T20:04:58.2242965+07:00",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "ShiftId": "CA-20261030-1959",
+  "Lines": [
+    {
+      "LineId": "28f383ab-f471-4c67-92ae-f246ff0394d7",
+      "ProductId": "MON-21",
+      "ProductName": "Mocha",
+      "BasePrice": {
+        "$numberDecimal": "45000"
+      },
+      "Options": [
+        {
+          "GroupId": "ICE",
+          "GroupName": "Lượng đá",
+          "ChoiceId": "NORMAL",
+          "ChoiceName": "Bình thường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        },
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "L",
+          "ChoiceName": "Lớn (L)",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        },
+        {
+          "GroupId": "SUGAR",
+          "GroupName": "Đường",
+          "ChoiceId": "100",
+          "ChoiceName": "100% đường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        },
+        {
+          "GroupId": "TOPPING",
+          "GroupName": "Topping",
+          "ChoiceId": "CREAM",
+          "ChoiceName": "Kem cheese",
+          "ExtraPrice": {
+            "$numberDecimal": "10000"
+          }
+        }
+      ],
+      "Quantity": 1
+    },
+    {
+      "LineId": "ddbe2483-cbc8-4ef8-8021-45d3fece3b9f",
+      "ProductId": "MON-19",
+      "ProductName": "Cappuccino",
+      "BasePrice": {
+        "$numberDecimal": "42000"
+      },
+      "Options": [
+        {
+          "GroupId": "ICE",
+          "GroupName": "Lượng đá",
+          "ChoiceId": "NORMAL",
+          "ChoiceName": "Bình thường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        },
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "M",
+          "ChoiceName": "Vừa (M)",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        },
+        {
+          "GroupId": "SUGAR",
+          "GroupName": "Đường",
+          "ChoiceId": "70",
+          "ChoiceName": "70% đường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        }
+      ],
+      "Quantity": 1
+    }
+  ],
+  "Promotion": {
+    "Code": "SALE10",
+    "Description": "Giảm 10% cho đơn từ 40.000 đ",
+    "Kind": "Percentage",
+    "Value": {
+      "$numberDecimal": "10"
+    },
+    "Discount": {
+      "$numberDecimal": "10200"
+    },
+    "DiscountableSubtotal": {
+      "$numberDecimal": "102000"
+    }
+  },
+  "Subtotal": {
+    "$numberDecimal": "102000"
+  },
+  "Discount": {
+    "$numberDecimal": "10200"
+  },
+  "Payable": {
+    "$numberDecimal": "91800"
+  },
+  "PaymentMethod": "BankTransfer",
+  "AmountReceived": {
+    "$numberDecimal": "91800"
+  },
+  "Change": {
+    "$numberDecimal": "0"
+  },
+  "IsDemo": false
+},
+{
+  "_id": "4d2cddb4-db49-4c46-bd83-093c2eb54b97",
+  "OrderId": "4d2cddb4-db49-4c46-bd83-093c2eb54b97",
+  "ReceiptNumber": "HD-20261031-4D2CDDB4DB494C46BD83093C2EB54B97",
+  "PaidAt": "2026-10-31T00:00:24.8347163+07:00",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "ShiftId": "CA-20261030-2256",
+  "Lines": [
+    {
+      "LineId": "c81fec24-d9a1-422f-83f9-d9a51824c517",
+      "ProductId": "MON-07",
+      "ProductName": "Burger bò",
+      "BasePrice": {
+        "$numberDecimal": "45000"
+      },
+      "Options": [
+        {
+          "GroupId": "THEM",
+          "GroupName": "Thêm nhân",
+          "ChoiceId": "PHO-MAI",
+          "ChoiceName": "Phô mai",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        },
+        {
+          "GroupId": "THEM",
+          "GroupName": "Thêm nhân",
+          "ChoiceId": "TRUNG",
+          "ChoiceName": "Trứng",
+          "ExtraPrice": {
+            "$numberDecimal": "7000"
+          }
+        }
+      ],
+      "Quantity": 1
+    }
+  ],
+  "Promotion": null,
+  "Subtotal": {
+    "$numberDecimal": "57000"
+  },
+  "Discount": {
+    "$numberDecimal": "0"
+  },
+  "Payable": {
+    "$numberDecimal": "57000"
+  },
+  "PaymentMethod": "Cash",
+  "AmountReceived": {
+    "$numberDecimal": "57000"
+  },
+  "Change": {
+    "$numberDecimal": "0"
+  },
+  "IsDemo": false
+},
+{
+  "_id": "639a1f40-f8c3-493d-8b00-4ad24ae5cfa4",
+  "OrderId": "639a1f40-f8c3-493d-8b00-4ad24ae5cfa4",
+  "ReceiptNumber": "HD-20261111-639A1F40F8C3493D8B004AD24AE5CFA4",
+  "PaidAt": "2026-11-11T16:05:51.4783157+07:00",
+  "StaffId": "TN02",
+  "StaffName": "Phạm Ngọc Thảo Chi",
+  "ShiftId": "CA-20261111-1555",
+  "Lines": [
+    {
+      "LineId": "29f4123a-4239-4c1b-a954-4a3bb8289425",
+      "ProductId": "MON-78",
+      "ProductName": "Mì Ý sốt bò bằm",
+      "BasePrice": {
+        "$numberDecimal": "59000"
+      },
+      "Options": [
+        {
+          "GroupId": "ADDON",
+          "GroupName": "Thêm món",
+          "ChoiceId": "CHEESE",
+          "ChoiceName": "Phô mai bào",
+          "ExtraPrice": {
+            "$numberDecimal": "7000"
+          }
+        }
+      ],
+      "Quantity": 1
+    },
+    {
+      "LineId": "b94f7dfb-f101-4006-a28c-c2f445e7d7f8",
+      "ProductId": "MON-46",
+      "ProductName": "Nước ép cam",
+      "BasePrice": {
+        "$numberDecimal": "38000"
+      },
+      "Options": [
+        {
+          "GroupId": "ICE",
+          "GroupName": "Lượng đá",
+          "ChoiceId": "NORMAL",
+          "ChoiceName": "Bình thường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        },
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "L",
+          "ChoiceName": "Lớn (L)",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        },
+        {
+          "GroupId": "SUGAR",
+          "GroupName": "Đường",
+          "ChoiceId": "70",
+          "ChoiceName": "70% đường",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        }
+      ],
+      "Quantity": 1
+    },
+    {
+      "LineId": "6d31a61f-6a91-4ddc-b762-5336850647bd",
+      "ProductId": "MON-79",
+      "ProductName": "Salad gà nướng",
+      "BasePrice": {
+        "$numberDecimal": "52000"
+      },
+      "Options": [
+        {
+          "GroupId": "SAUCE",
+          "GroupName": "Chọn sốt",
+          "ChoiceId": "SESAME",
+          "ChoiceName": "Sốt mè rang",
+          "ExtraPrice": {
+            "$numberDecimal": "0"
+          }
+        }
+      ],
+      "Quantity": 1
+    }
+  ],
+  "Promotion": null,
+  "Subtotal": {
+    "$numberDecimal": "161000"
+  },
+  "Discount": {
+    "$numberDecimal": "0"
+  },
+  "Payable": {
+    "$numberDecimal": "161000"
+  },
+  "PaymentMethod": "Cash",
+  "AmountReceived": {
+    "$numberDecimal": "161000"
+  },
+  "Change": {
+    "$numberDecimal": "0"
+  },
+  "IsDemo": false
+},
+{
+  "_id": "3f6a35fb-9712-45a5-a6ca-13e808ca8750",
+  "OrderId": "3f6a35fb-9712-45a5-a6ca-13e808ca8750",
+  "ReceiptNumber": "HD-20261030-3F6A35FB971245A5A6CA13E808CA8750",
+  "PaidAt": "2026-10-30T20:42:11.2349818+07:00",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "ShiftId": "CA-20261030-2034",
+  "Lines": [
+    {
+      "LineId": "62f3efee-f5af-46c9-8a06-8221a5a9c441",
+      "ProductId": "MON-07",
+      "ProductName": "Burger bò",
+      "BasePrice": {
+        "$numberDecimal": "45000"
+      },
+      "Options": [
+        {
+          "GroupId": "THEM",
+          "GroupName": "Thêm nhân",
+          "ChoiceId": "PHO-MAI",
+          "ChoiceName": "Phô mai",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        },
+        {
+          "GroupId": "THEM",
+          "GroupName": "Thêm nhân",
+          "ChoiceId": "TRUNG",
+          "ChoiceName": "Trứng",
+          "ExtraPrice": {
+            "$numberDecimal": "7000"
+          }
+        }
+      ],
+      "Quantity": 1
+    },
+    {
+      "LineId": "77df9ba9-d896-4879-b075-7d9be00ed14d",
+      "ProductId": "MON-08",
+      "ProductName": "Khoai tây chiên",
+      "BasePrice": {
+        "$numberDecimal": "25000"
+      },
+      "Options": [],
+      "Quantity": 1
+    },
+    {
+      "LineId": "7dc773b5-5d3e-41bf-a283-d9a8946ae4bd",
+      "ProductId": "MON-10",
+      "ProductName": "Nước suối",
+      "BasePrice": {
+        "$numberDecimal": "10000"
+      },
+      "Options": [],
+      "Quantity": 1
+    }
+  ],
+  "Promotion": null,
+  "Subtotal": {
+    "$numberDecimal": "92000"
+  },
+  "Discount": {
+    "$numberDecimal": "0"
+  },
+  "Payable": {
+    "$numberDecimal": "92000"
+  },
+  "PaymentMethod": "BankTransfer",
+  "AmountReceived": {
+    "$numberDecimal": "92000"
+  },
+  "Change": {
+    "$numberDecimal": "0"
+  },
+  "IsDemo": false
+},
+{
+  "_id": "9128352e-cc3a-4a2f-9025-0591965e00e2",
+  "OrderId": "9128352e-cc3a-4a2f-9025-0591965e00e2",
+  "ReceiptNumber": "HD-20261031-9128352ECC3A4A2F90250591965E00E2",
+  "PaidAt": "2026-10-31T00:00:12.5850939+07:00",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "ShiftId": "CA-20261030-2256",
+  "Lines": [
+    {
+      "LineId": "ebeea4ed-deb6-4e60-ade5-bd16fe4e9299",
+      "ProductId": "MON-01",
+      "ProductName": "Cà phê đen",
+      "BasePrice": {
+        "$numberDecimal": "25000"
+      },
+      "Options": [],
+      "Quantity": 1
+    },
+    {
+      "LineId": "079ac5ae-066f-48c3-832c-dc88e0a2e420",
+      "ProductId": "MON-02",
+      "ProductName": "Cà phê sữa",
+      "BasePrice": {
+        "$numberDecimal": "30000"
+      },
+      "Options": [
+        {
+          "GroupId": "SIZE",
+          "GroupName": "Kích cỡ",
+          "ChoiceId": "L",
+          "ChoiceName": "Lớn (L)",
+          "ExtraPrice": {
+            "$numberDecimal": "5000"
+          }
+        }
+      ],
+      "Quantity": 1
+    }
+  ],
+  "Promotion": null,
+  "Subtotal": {
+    "$numberDecimal": "60000"
+  },
+  "Discount": {
+    "$numberDecimal": "0"
+  },
+  "Payable": {
+    "$numberDecimal": "60000"
+  },
+  "PaymentMethod": "BankTransfer",
+  "AmountReceived": {
+    "$numberDecimal": "60000"
+  },
+  "Change": {
+    "$numberDecimal": "0"
+  },
+  "IsDemo": false
+}]

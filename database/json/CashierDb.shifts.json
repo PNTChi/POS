@@ -1,0 +1,336 @@
+[{
+  "_id": "CA-20261023-0013",
+  "ShiftId": "CA-20261023-0013",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "OpenedAt": "2026-10-23T00:13:15.7376962+07:00",
+  "StartingCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedTransfer": {
+    "$numberDecimal": "97000"
+  },
+  "Difference": {
+    "$numberDecimal": "0"
+  },
+  "Status": "Closed",
+  "ClosedAt": "2026-10-23T00:15:53.0997695+07:00",
+  "ActualCash": {
+    "$numberDecimal": "1000000"
+  }
+},
+{
+  "_id": "CA-20261023-0002",
+  "ShiftId": "CA-20261023-0002",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "OpenedAt": "2026-10-23T00:03:05.6141335+07:00",
+  "StartingCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedCash": {
+    "$numberDecimal": "1065000"
+  },
+  "ExpectedTransfer": {
+    "$numberDecimal": "0"
+  },
+  "Difference": {
+    "$numberDecimal": "0"
+  },
+  "Status": "Closed",
+  "ClosedAt": "2026-10-23T00:03:26.1687118+07:00",
+  "ActualCash": {
+    "$numberDecimal": "1065000"
+  }
+},
+{
+  "_id": "CA-20261022-2343",
+  "ShiftId": "CA-20261022-2343",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "OpenedAt": "2026-10-22T23:45:10.7236361+07:00",
+  "StartingCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedCash": {
+    "$numberDecimal": "1070000"
+  },
+  "ExpectedTransfer": {
+    "$numberDecimal": "0"
+  },
+  "Difference": {
+    "$numberDecimal": "0"
+  },
+  "Status": "Closed",
+  "ClosedAt": "2026-10-22T23:45:37.0275612+07:00",
+  "ActualCash": {
+    "$numberDecimal": "1070000"
+  }
+},
+{
+  "_id": "CA-20261023-0201",
+  "ShiftId": "CA-20261023-0201",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "OpenedAt": "2026-10-23T02:01:06.5916103+07:00",
+  "StartingCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedTransfer": {
+    "$numberDecimal": "82000"
+  },
+  "Difference": {
+    "$numberDecimal": "0"
+  },
+  "Status": "Closed",
+  "ClosedAt": "2026-10-23T04:28:25.5145914+07:00",
+  "ActualCash": {
+    "$numberDecimal": "1000000"
+  }
+},
+{
+  "_id": "CA-20261030-1959",
+  "ShiftId": "CA-20261030-1959",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "OpenedAt": "2026-10-30T19:59:38.0802842+07:00",
+  "StartingCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedCash": {
+    "$numberDecimal": "1253000"
+  },
+  "ExpectedTransfer": {
+    "$numberDecimal": "91800"
+  },
+  "Difference": {
+    "$numberDecimal": "0"
+  },
+  "Status": "Closed",
+  "ClosedAt": "2026-10-30T20:06:56.7942457+07:00",
+  "ActualCash": {
+    "$numberDecimal": "1253000"
+  }
+},
+{
+  "_id": "CA-20261030-2022",
+  "ShiftId": "CA-20261030-2022",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "OpenedAt": "2026-10-30T20:22:32.0361327+07:00",
+  "StartingCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedTransfer": {
+    "$numberDecimal": "0"
+  },
+  "Difference": {
+    "$numberDecimal": "0"
+  },
+  "Status": "Closed",
+  "ClosedAt": "2026-10-30T20:22:52.3518237+07:00",
+  "ActualCash": {
+    "$numberDecimal": "1000000"
+  }
+},
+{
+  "_id": "CA-20261030-2034",
+  "ShiftId": "CA-20261030-2034",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "OpenedAt": "2026-10-30T20:34:48.9325146+07:00",
+  "StartingCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedTransfer": {
+    "$numberDecimal": "92000"
+  },
+  "Difference": {
+    "$numberDecimal": "0"
+  },
+  "Status": "Closed",
+  "ClosedAt": "2026-10-30T20:42:24.0598461+07:00",
+  "ActualCash": {
+    "$numberDecimal": "1000000"
+  }
+},
+{
+  "_id": "CA-20261030-2256",
+  "ShiftId": "CA-20261030-2256",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "OpenedAt": "2026-10-30T22:56:20.8624890+07:00",
+  "StartingCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedCash": {
+    "$numberDecimal": "1057000"
+  },
+  "ExpectedTransfer": {
+    "$numberDecimal": "60000"
+  },
+  "Difference": {
+    "$numberDecimal": "0"
+  },
+  "Status": "Closed",
+  "ClosedAt": "2026-10-31T00:00:38.8266522+07:00",
+  "ActualCash": {
+    "$numberDecimal": "1057000"
+  }
+},
+{
+  "_id": "CA-20261106-1433",
+  "ShiftId": "CA-20261106-1433",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "OpenedAt": "2026-11-06T14:34:01.3950335+07:00",
+  "StartingCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedCash": {
+    "$numberDecimal": "1164000"
+  },
+  "ExpectedTransfer": {
+    "$numberDecimal": "80000"
+  },
+  "Difference": {
+    "$numberDecimal": "0"
+  },
+  "Status": "Closed",
+  "ClosedAt": "2026-11-06T15:05:56.9129114+07:00",
+  "ActualCash": {
+    "$numberDecimal": "1164000"
+  }
+},
+{
+  "_id": "CA-20261106-1731",
+  "ShiftId": "CA-20261106-1731",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "OpenedAt": "2026-11-06T17:31:48.7715856+07:00",
+  "StartingCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedTransfer": {
+    "$numberDecimal": "0"
+  },
+  "Difference": {
+    "$numberDecimal": "0"
+  },
+  "Status": "Closed",
+  "ClosedAt": "2026-11-06T17:32:16.4548361+07:00",
+  "ActualCash": {
+    "$numberDecimal": "1000000"
+  }
+},
+{
+  "_id": "CA-20261110-1655",
+  "ShiftId": "CA-20261110-1655",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "OpenedAt": "2026-11-10T16:55:47.3718773+07:00",
+  "StartingCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedTransfer": {
+    "$numberDecimal": "0"
+  },
+  "Difference": {
+    "$numberDecimal": "0"
+  },
+  "Status": "Closed",
+  "ClosedAt": "2026-11-10T17:05:04.1931726+07:00",
+  "ActualCash": {
+    "$numberDecimal": "1000000"
+  }
+},
+{
+  "_id": "CA-20261111-1545",
+  "ShiftId": "CA-20261111-1545",
+  "StaffId": "TN02",
+  "StaffName": "Phạm Ngọc Thảo Chi",
+  "OpenedAt": "2026-11-11T15:45:24.9233308+07:00",
+  "StartingCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedTransfer": {
+    "$numberDecimal": "0"
+  },
+  "Difference": {
+    "$numberDecimal": "0"
+  },
+  "Status": "Closed",
+  "ClosedAt": "2026-11-11T15:54:33.9154719+07:00",
+  "ActualCash": {
+    "$numberDecimal": "1000000"
+  }
+},
+{
+  "_id": "CA-20261111-1555",
+  "ShiftId": "CA-20261111-1555",
+  "StaffId": "TN02",
+  "StaffName": "Phạm Ngọc Thảo Chi",
+  "OpenedAt": "2026-11-11T15:55:56.8305682+07:00",
+  "StartingCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedCash": {
+    "$numberDecimal": "1161000"
+  },
+  "ExpectedTransfer": {
+    "$numberDecimal": "109000"
+  },
+  "Difference": {
+    "$numberDecimal": "0"
+  },
+  "Status": "Closed",
+  "ClosedAt": "2026-11-11T16:10:23.5282769+07:00",
+  "ActualCash": {
+    "$numberDecimal": "1161000"
+  }
+},
+{
+  "_id": "CA-20261112-2129",
+  "ShiftId": "CA-20261112-2129",
+  "StaffId": "QL01",
+  "StaffName": "Nguyễn Ngọc Yến Nhi",
+  "OpenedAt": "2026-11-12T21:29:46.4409787+07:00",
+  "StartingCash": {
+    "$numberDecimal": "1000000"
+  },
+  "ExpectedCash": {
+    "$numberDecimal": "1051300"
+  },
+  "ExpectedTransfer": {
+    "$numberDecimal": "0"
+  },
+  "Difference": {
+    "$numberDecimal": "0"
+  },
+  "Status": "Closed",
+  "ClosedAt": "2026-11-12T22:00:22.8097491+07:00",
+  "ActualCash": {
+    "$numberDecimal": "1051300"
+  }
+}]

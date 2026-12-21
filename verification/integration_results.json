@@ -1,0 +1,254 @@
+[
+  {
+    "id": "IT01",
+    "title": "\u0110\u1ECDc danh m\u1EE5c Atlas b\u1EB1ng adapter th\u1EADt",
+    "steps": "\u0110\u1ECDc catalog t\u1EEB database th\u1EED \u0111\u01B0\u1EE3c sao ch\u00E9p t\u1EEB Atlas.",
+    "data": "80 m\u00F3n c\u1EE7a b\u1EA3n cung c\u1EA5p",
+    "expected": "\u0110\u1ECDc \u0111\u1EE7 m\u00F3n, gi\u00E1 v\u00E0 t\u00F9y ch\u1ECDn kh\u00F4ng l\u1ED7i.",
+    "actual": "\u0110\u1ECDc 80 m\u00F3n qua MongoCatalogStore.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT02",
+    "title": "\u0110\u0103ng nh\u1EADp Manager",
+    "steps": "\u0110\u0103ng nh\u1EADp t\u00E0i kho\u1EA3n Manager th\u1EED.",
+    "data": "qa_manager",
+    "expected": "Vai tr\u00F2 Manager, phi\u00EAn h\u1EE3p l\u1EC7.",
+    "actual": "\u0110\u0103ng nh\u1EADp th\u00E0nh c\u00F4ng.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT03",
+    "title": "Sai m\u1EADt kh\u1EA9u v\u00E0 t\u00E0i kho\u1EA3n kh\u00F3a",
+    "steps": "Th\u1EED sai m\u1EADt kh\u1EA9u; th\u1EED t\u00E0i kho\u1EA3n b\u1ECB kh\u00F3a.",
+    "data": "qa_manager / sai; qa_locked",
+    "expected": "T\u1EEB ch\u1ED1i c\u1EA3 hai.",
+    "actual": "Hai \u0111\u0103ng nh\u1EADp b\u1ECB t\u1EEB ch\u1ED1i.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT04",
+    "title": "T\u1EA1o danh m\u1EE5c v\u00E0 ch\u1EB7n tr\u00F9ng",
+    "steps": "T\u1EA1o QA Category; t\u1EA1o l\u1EA1i c\u00F9ng t\u00EAn.",
+    "data": "QA Category",
+    "expected": "L\u01B0u \u0111\u01B0\u1EE3c l\u1EA7n \u0111\u1EA7u; t\u1EEB ch\u1ED1i t\u00EAn tr\u00F9ng.",
+    "actual": "Danh m\u1EE5c \u0111\u01B0\u1EE3c l\u01B0u; t\u00EAn tr\u00F9ng b\u1ECB ch\u1EB7n.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT05",
+    "title": "Th\u00EAm s\u1EA3n ph\u1EA9m \u0111\u00FAng quy t\u1EAFc m\u00E3 m\u1EDBi",
+    "steps": "Th\u00EAm s\u1EA3n ph\u1EA9m; \u0111\u1ECDc l\u1EA1i t\u1EEB MongoDB.",
+    "data": "MON-901; 25.000 \u0111",
+    "expected": "C\u00F3 \u0111\u00FAng m\u00E3, gi\u00E1 v\u00E0 danh m\u1EE5c.",
+    "actual": "S\u1EA3n ph\u1EA9m \u0111\u01B0\u1EE3c l\u01B0u v\u00E0 \u0111\u1ECDc l\u1EA1i \u0111\u00FAng.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT06",
+    "title": "Ch\u1EB7n m\u00E3 s\u1EA3n ph\u1EA9m tr\u00F9ng v\u00E0 gi\u00E1 \u00E2m",
+    "steps": "Th\u00EAm l\u1EA1i MON-901; s\u1EEDa gi\u00E1 \u00E2m.",
+    "data": "MON-901; -1 \u0111",
+    "expected": "T\u1EEB ch\u1ED1i; gi\u1EEF gi\u00E1 c\u0169.",
+    "actual": "Tr\u00F9ng m\u00E3 v\u00E0 gi\u00E1 \u00E2m b\u1ECB ch\u1EB7n.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT07",
+    "title": "S\u1EEDa m\u00F3n v\u00E0 snapshot \u1EA3nh Base64",
+    "steps": "G\u1EAFn \u1EA3nh PNG th\u1EED; s\u1EEDa gi\u00E1; \u0111\u1ECDc l\u1EA1i.",
+    "data": "MON-901; 30.000 \u0111; \u1EA3nh 8\u00D78",
+    "expected": "Gi\u00E1 v\u00E0 d\u1EEF li\u1EC7u \u1EA3nh \u0111\u01B0\u1EE3c gi\u1EEF.",
+    "actual": "\u1EA2nh Base64 v\u00E0 gi\u00E1 \u0111\u1ECDc l\u1EA1i \u0111\u00FAng.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT08",
+    "title": "Ch\u1EB7n x\u00F3a danh m\u1EE5c c\u00F2n m\u00F3n",
+    "steps": "X\u00F3a QA Category khi MON-901 \u0111ang thu\u1ED9c danh m\u1EE5c.",
+    "data": "QA Category",
+    "expected": "T\u1EEB ch\u1ED1i x\u00F3a.",
+    "actual": "\u0110\u00E3 ch\u1EB7n x\u00F3a danh m\u1EE5c c\u00F2n s\u1EA3n ph\u1EA9m.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT09",
+    "title": "\u0110\u1ED5i t\u00EAn danh m\u1EE5c \u0111\u1ED3ng b\u1ED9 m\u00F3n",
+    "steps": "\u0110\u1ED5i QA Category th\u00E0nh QA Renamed; \u0111\u1ECDc s\u1EA3n ph\u1EA9m.",
+    "data": "QA Category \u2192 QA Renamed",
+    "expected": "M\u00F3n \u0111\u01B0\u1EE3c chuy\u1EC3n sang t\u00EAn danh m\u1EE5c m\u1EDBi.",
+    "actual": "Danh m\u1EE5c v\u00E0 m\u00F3n \u0111\u1ED3ng b\u1ED9.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT10",
+    "title": "L\u01B0u t\u00F9y ch\u1ECDn v\u00E0 ch\u1EB7n min/max sai",
+    "steps": "Th\u00EAm c\u1EE1 M/L; th\u1EED min=2,max=1.",
+    "data": "M \u002B0; L \u002B5.000",
+    "expected": "Gi\u1EEF nh\u00F3m h\u1EE3p l\u1EC7; t\u1EEB ch\u1ED1i gi\u1EDBi h\u1EA1n sai.",
+    "actual": "T\u00F9y ch\u1ECDn l\u01B0u \u0111\u00FAng; min/max sai b\u1ECB ch\u1EB7n.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT11",
+    "title": "Ch\u1EB7n nh\u00F3m b\u1EAFt bu\u1ED9c kh\u00F4ng c\u00F3 l\u1EF1a ch\u1ECDn b\u00E1n \u0111\u01B0\u1EE3c",
+    "steps": "L\u01B0u nh\u00F3m min=1 nh\u01B0ng m\u1ECDi l\u1EF1a ch\u1ECDn ng\u1EEBng b\u00E1n.",
+    "data": "M,L Available=false",
+    "expected": "T\u1EEB ch\u1ED1i c\u1EA5u h\u00ECnh kh\u00F4ng th\u1EC3 ch\u1ECDn.",
+    "actual": "C\u1EA5u h\u00ECnh b\u1EA5t kh\u1EA3 d\u1EE5ng b\u1ECB t\u1EEB ch\u1ED1i.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT12",
+    "title": "L\u01B0u khuy\u1EBFn m\u00E3i theo s\u1EA3n ph\u1EA9m",
+    "steps": "T\u1EA1o QA10 \u00E1p d\u1EE5ng ri\u00EAng MON-901; \u0111\u1ECDc l\u1EA1i.",
+    "data": "10%; MON-901",
+    "expected": "\u0110\u1ECDc l\u1EA1i \u0111\u00FAng \u0111i\u1EC1u ki\u1EC7n ph\u1EA1m vi.",
+    "actual": "Khuy\u1EBFn m\u00E3i v\u00E0 ph\u1EA1m vi \u0111\u01B0\u1EE3c gi\u1EEF.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT13",
+    "title": "Ch\u1EB7n ph\u1EA7n tr\u0103m tr\u00EAn 100",
+    "steps": "T\u1EA1o \u01B0u \u0111\u00E3i 101%.",
+    "data": "QA101; 101%",
+    "expected": "T\u1EEB ch\u1ED1i.",
+    "actual": "Gi\u00E1 tr\u1ECB 101% b\u1ECB ch\u1EB7n.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT14",
+    "title": "M\u1EDF ca v\u00E0 ch\u1EB7n hai ca \u0111\u1ED3ng th\u1EDDi",
+    "steps": "M\u1EDF QA-SHIFT; m\u1EDF ti\u1EBFp QA-SECOND.",
+    "data": "\u0110\u1EA7u ca 100.000 \u0111",
+    "expected": "M\u1ED9t ca m\u1EDF; ca th\u1EE9 hai b\u1ECB ch\u1EB7n.",
+    "actual": "Ca QA-SHIFT m\u1EDF; ca th\u1EE9 hai b\u1ECB ch\u1EB7n.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT15",
+    "title": "Manager chuy\u1EC3n phi\u00EAn v\u00E0 menu cho Cashier",
+    "steps": "Kh\u1EDFi t\u1EA1o Cashier qua c\u1EA7u n\u1ED1i Manager.",
+    "data": "QA-SHIFT; danh m\u1EE5c MongoDB",
+    "expected": "C\u00F9ng ca; c\u00F3 m\u00F3n MON-901 v\u00E0 t\u00F9y ch\u1ECDn m\u1EDBi.",
+    "actual": "Cashier nh\u1EADn \u0111\u00FAng ca v\u00E0 danh m\u1EE5c.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT16",
+    "title": "Checkout ti\u1EC1n m\u1EB7t l\u01B0u MongoDB",
+    "steps": "Ch\u1ECDn MON-901 c\u1EE1 L, s\u1ED1 l\u01B0\u1EE3ng 2; \u00E1p QA10; tr\u1EA3 100.000.",
+    "data": "(30.000\u002B5.000)\u00D72=70.000; gi\u1EA3m 7.000",
+    "expected": "Ph\u1EA3i tr\u1EA3 63.000; th\u1EEBa 37.000; c\u00F3 1 \u0111\u01A1n.",
+    "actual": "\u0110\u00E3 l\u01B0u; ph\u1EA3i tr\u1EA3 63.000 \u0111; th\u1EEBa 37.000 \u0111.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT17",
+    "title": "G\u1EEDi l\u1EA1i kh\u00F4ng t\u1EA1o \u0111\u01A1n tr\u00F9ng",
+    "steps": "G\u1ECDi checkout l\u1EA1i v\u00E0 \u0111\u1EBFm orders.",
+    "data": "Giao d\u1ECBch IT16",
+    "expected": "V\u1EABn 1 \u0111\u01A1n, c\u00F9ng OrderId.",
+    "actual": "MongoDB v\u1EABn c\u00F3 \u0111\u00FAng 1 \u0111\u01A1n.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT18",
+    "title": "L\u1ECBch s\u1EED v\u00E0 mapper \u0111\u1ECDc l\u1EA1i h\u00F3a \u0111\u01A1n",
+    "steps": "\u0110\u1ECDc l\u1ECBch s\u1EED b\u1EB1ng MongoReceiptHistory.",
+    "data": "\u0110\u01A1n IT16",
+    "expected": "\u0110\u00FAng s\u1ED1 ti\u1EC1n, ca, \u1EA3nh ch\u1EE5p gi\u00E1 v\u00E0 ph\u1EE5 thu.",
+    "actual": "1 h\u00F3a \u0111\u01A1n h\u1EE3p l\u1EC7; \u0111\u01A1n gi\u00E1 snapshot 35.000 \u0111.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT19",
+    "title": "S\u1EEDa gi\u00E1 kh\u00F4ng thay h\u00F3a \u0111\u01A1n c\u0169",
+    "steps": "S\u1EEDa gi\u00E1 MON-901 th\u00E0nh 40.000; \u0111\u1ECDc h\u00F3a \u0111\u01A1n IT16.",
+    "data": "Gi\u00E1 m\u1EDBi 40.000",
+    "expected": "H\u00F3a \u0111\u01A1n c\u0169 v\u1EABn c\u00F3 \u0111\u01A1n gi\u00E1 35.000 g\u1ED3m ph\u1EE5 thu.",
+    "actual": "H\u00F3a \u0111\u01A1n c\u0169 gi\u1EEF nguy\u00EAn gi\u00E1.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT20",
+    "title": "Chuy\u1EC3n kho\u1EA3n c\u1EA7n x\u00E1c nh\u1EADn",
+    "steps": "T\u1EA1o \u0111\u01A1n m\u1EDBi 1 m\u00F3n M; th\u1EED ch\u01B0a x\u00E1c nh\u1EADn, r\u1ED3i x\u00E1c nh\u1EADn.",
+    "data": "40.000 \u0111; BankTransfer",
+    "expected": "L\u1EA7n \u0111\u1EA7u t\u1EEB ch\u1ED1i; l\u1EA7n sau l\u01B0u \u0111\u00FAng 1 \u0111\u01A1n.",
+    "actual": "Ch\u01B0a x\u00E1c nh\u1EADn b\u1ECB ch\u1EB7n; x\u00E1c nh\u1EADn l\u01B0u 40.000 \u0111.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT21",
+    "title": "\u0110\u1ED1i so\u00E1t ti\u1EC1n m\u1EB7t v\u00E0 chuy\u1EC3n kho\u1EA3n",
+    "steps": "\u0110\u1ECDc ca v\u00E0 2 h\u00F3a \u0111\u01A1n; nh\u1EADp th\u1EF1c t\u1EBF 163.000.",
+    "data": "\u0110\u1EA7u ca100.000; ti\u1EC1n m\u1EB7t63.000; CK40.000",
+    "expected": "D\u1EF1 ki\u1EBFn163.000; CK40.000; ch\u00EAnh l\u1EC7ch0.",
+    "actual": "D\u1EF1 ki\u1EBFn 163.000 \u0111; CK 40.000 \u0111; l\u1EC7ch 0 \u0111.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT22",
+    "title": "L\u1ECBch s\u1EED l\u1ECDc theo ca v\u00E0 ph\u01B0\u01A1ng th\u1EE9c",
+    "steps": "L\u1ECDc QA-SHIFT v\u00E0 BankTransfer.",
+    "data": "2 h\u00F3a \u0111\u01A1n, 1 chuy\u1EC3n kho\u1EA3n",
+    "expected": "Tr\u1EA3 v\u1EC1 \u0111\u00FAng 1 \u0111\u01A1n 40.000 \u0111.",
+    "actual": "\u0110\u00FAng 1 \u0111\u01A1n chuy\u1EC3n kho\u1EA3n.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT23",
+    "title": "B\u00E1o c\u00E1o t\u1ED5ng doanh thu",
+    "steps": "L\u1EADp b\u00E1o c\u00E1o ng\u00E0y hi\u1EC7n t\u1EA1i t\u1EEB 2 h\u00F3a \u0111\u01A1n.",
+    "data": "63.000\u002B40.000",
+    "expected": "2 \u0111\u01A1n; doanh thu103.000; gi\u1EA3m7.000.",
+    "actual": "2 \u0111\u01A1n; doanh thu 103.000 \u0111; gi\u1EA3m 7.000 \u0111.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT24",
+    "title": "Ch\u1EB7n Cashier s\u1EEDa danh m\u1EE5c",
+    "steps": "\u0110\u0103ng nh\u1EADp Cashier; th\u1EED s\u1EEDa gi\u00E1 v\u00E0 t\u1EA1o danh m\u1EE5c.",
+    "data": "qa_cashier",
+    "expected": "T\u1EEB ch\u1ED1i c\u1EA3 hai.",
+    "actual": "Cashier kh\u00F4ng \u0111\u01B0\u1EE3c s\u1EEDa danh m\u1EE5c/m\u00F3n.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT25",
+    "title": "\u0110\u00F3ng ca v\u00E0 kh\u00F3a phi\u00EAn Cashier",
+    "steps": "\u0110\u00F3ng ca v\u1EDBi th\u1EF1c t\u1EBF163.000; \u0111\u1ECDc phi\u00EAn.",
+    "data": "QA-SHIFT",
+    "expected": "Ca Closed; phi\u00EAn ShiftOpen=false.",
+    "actual": "Ca \u0111\u00F3ng v\u00E0 phi\u00EAn b\u1ECB kh\u00F3a.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT26",
+    "title": "Ch\u1EB7n t\u00E1i s\u1EED d\u1EE5ng m\u00E3 ca \u0111\u00E3 \u0111\u00F3ng",
+    "steps": "M\u1EDF ca m\u1EDBi v\u1EDBi l\u1EA1i QA-SHIFT; th\u1EED t\u1EA1o tr\u1EF1c ti\u1EBFp \u1EDF l\u1EDBp l\u01B0u tr\u1EEF.",
+    "data": "QA-SHIFT \u0111\u00E3 c\u00F3 l\u1ECBch s\u1EED",
+    "expected": "T\u1EEB ch\u1ED1i \u1EDF controller v\u00E0 kho MongoDB; gi\u1EEF nguy\u00EAn ca c\u0169.",
+    "actual": "Controller v\u00E0 MongoDB \u0111\u1EC1u ch\u1EB7n m\u00E3 ca c\u0169; l\u1ECBch s\u1EED gi\u1EEF nguy\u00EAn.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT27",
+    "title": "X\u00F3a s\u1EA3n ph\u1EA9m th\u1EF1c tr\u00EAn MongoDB",
+    "steps": "X\u00F3a MON-901; \u0111\u1ECDc l\u1EA1i catalog.",
+    "data": "MON-901",
+    "expected": "M\u00F3n kh\u00F4ng c\u00F2n, h\u00F3a \u0111\u01A1n c\u0169 v\u1EABn nguy\u00EAn.",
+    "actual": "X\u00F3a m\u00F3n th\u00E0nh c\u00F4ng; gi\u1EEF 2 h\u00F3a \u0111\u01A1n.",
+    "status": "PASS"
+  },
+  {
+    "id": "IT28",
+    "title": "X\u00F3a khuy\u1EBFn m\u00E3i kh\u1ECFi MongoDB",
+    "steps": "X\u00F3a b\u1EB1ng m\u00E3 kh\u00E1c hoa th\u01B0\u1EDDng; \u0111\u1ECDc l\u1EA1i v\u00E0 \u0111\u1ED1i chi\u1EBFu c\u00E1c m\u00E3 c\u00F2n l\u1EA1i.",
+    "data": "qa10 t\u01B0\u01A1ng \u1EE9ng QA10",
+    "expected": "Kh\u00F4ng c\u00F2n QA10; kh\u00F4ng m\u1EA5t c\u00E1c m\u00E3 kh\u00E1c.",
+    "actual": "\u0110\u00E3 x\u00F3a \u0111\u00FAng QA10, gi\u1EEF nguy\u00EAn c\u00E1c m\u00E3 kh\u00E1c.",
+    "status": "PASS"
+  }
+]

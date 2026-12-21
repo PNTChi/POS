@@ -1,0 +1,11 @@
+{
+  "database": "Phase6Compass_c40bda09",
+  "cash_filter_count": 7,
+  "export_count": 13,
+  "import_count": 13,
+  "canonical_bson_equal": true,
+  "original_database_unchanged": true,
+  "content_sha256": "5d9c145e8360d30f1ee1f8fa1f27b6ff9ba5ff1e35b9ce2276280270346bb4fe",
+  "scope": "Compass Canonical Extended JSON document roundtrip; not a full BSON/index backup.",
+  "test_database_removed": true
+}

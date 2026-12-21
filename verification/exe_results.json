@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "shift_id": "CA-20261110-2341",
+  "receipt_number": "HD-20261110-85396E8905B947829049DB7E071647FF",
+  "orders_for_shift": 1,
+  "payable": 10000,
+  "received": 20000,
+  "change": 10000,
+  "starting_cash": 1000000,
+  "actual_cash": 1010000,
+  "difference": 0,
+  "shift_status": "Closed",
+  "environment": "Local MongoDB127.0.0.1:27028, original EXE extracted from ZIP copied to Phase6PosAudit.exe without binary changes to work around Computer Use misidentification.",
+  "exe_sha256": "6518a2b0793097bc5929ff922533e8f6f2c5da458412aac334191c6db1ee23d3",
+  "header_issue": "Found stale header after shift open/close; fixed subsequently and verified by WinForms regression64/64."
+}

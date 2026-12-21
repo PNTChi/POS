@@ -1,0 +1,40 @@
+{
+  "original_database": "CashierDb",
+  "collections": {
+    "shifts": {
+      "before": 11,
+      "after": 11,
+      "unchanged": true
+    },
+    "promotions": {
+      "before": 4,
+      "after": 4,
+      "unchanged": true
+    },
+    "catalog": {
+      "before": 80,
+      "after": 80,
+      "unchanged": true
+    },
+    "accounts": {
+      "before": 3,
+      "after": 3,
+      "unchanged": true
+    },
+    "orders": {
+      "before": 13,
+      "after": 13,
+      "unchanged": true
+    },
+    "categories": {
+      "before": 12,
+      "after": 12,
+      "unchanged": true
+    }
+  },
+  "all_unchanged": true,
+  "test_databases_removed": [
+    "Phase6Test_20261110_9124ee2a",
+    "Phase6Test_20261110_9ecde3f7"
+  ]
+}

@@ -1,0 +1,68 @@
+[{
+  "_id": "HETHAN",
+  "Code": "HETHAN",
+  "Description": "Mã mẫu đã hết hạn",
+  "Kind": "Percentage",
+  "Value": {
+    "$numberDecimal": "20"
+  },
+  "MinimumSubtotal": {
+    "$numberDecimal": "0"
+  },
+  "StartsAt": "2025-01-01T00:00:00.0000000+07:00",
+  "EndsAt": "2025-12-31T23:59:59.0000000+07:00",
+  "Active": false,
+  "ProductIds": [],
+  "Categories": []
+},
+{
+  "_id": "SALE10",
+  "Code": "SALE10",
+  "Description": "Giảm 10% cho đơn từ 40.000 đ",
+  "Kind": "Percentage",
+  "Value": {
+    "$numberDecimal": "10"
+  },
+  "MinimumSubtotal": {
+    "$numberDecimal": "40000"
+  },
+  "StartsAt": "2026-01-01T00:00:00.0000000+07:00",
+  "EndsAt": "2030-12-31T23:59:59.0000000+07:00",
+  "Active": true,
+  "ProductIds": [],
+  "Categories": []
+},
+{
+  "_id": "GIAM5K",
+  "Code": "GIAM5K",
+  "Description": "Giảm 5.000 đ cho đơn từ 50.000 đ",
+  "Kind": "FixedAmount",
+  "Value": {
+    "$numberDecimal": "5000"
+  },
+  "MinimumSubtotal": {
+    "$numberDecimal": "50000"
+  },
+  "StartsAt": "2026-01-01T00:00:00.0000000+07:00",
+  "EndsAt": "2030-12-31T23:59:59.0000000+07:00",
+  "Active": true,
+  "ProductIds": [],
+  "Categories": []
+},
+{
+  "_id": "KM8C9E",
+  "Code": "KM8C9E",
+  "Description": "Giảm 10% áp dụng cho toàn bộ đơn hàng",
+  "Kind": "Percentage",
+  "Value": {
+    "$numberDecimal": "10"
+  },
+  "MinimumSubtotal": {
+    "$numberDecimal": "0"
+  },
+  "StartsAt": "2026-10-30T16:13:17.1265674+07:00",
+  "EndsAt": "2026-11-29T16:13:17.1266507+07:00",
+  "Active": true,
+  "ProductIds": [],
+  "Categories": []
+}]

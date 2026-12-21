@@ -1,0 +1,24 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "3887109b-6c65-4571-908b-b759630818e7",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1795711367945"
+        }
+      },
+      "favorite": {
+        "name": "cashiercluster.dsoodvu.mongodb.net"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb+srv://pntchi16112005_db_user@cashiercluster.dsoodvu.mongodb.net/",
+        "oidc": {}
+      }
+    }
+  ]
+}

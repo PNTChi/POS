@@ -1,0 +1,17 @@
+Manager automated business & store tests — 2026-11-10T16:00:23.1496817+00:00
+PASS | TC_M01 Đăng nhập: tài khoản hợp lệ, sai mật khẩu, tài khoản bị khóa
+PASS | TC_M02 Mở ca: bắt đầu ca thành công, chặn mở 2 ca cùng lúc, kiểm tra quyền
+PASS | TC_M03 Đóng ca & đối soát: tính đúng tiền thực tế, tiền lý thuyết và chênh lệch
+PASS | TC_M04 Quản lý món: thêm món, sửa giá, kiểm tra giá âm và trùng mã
+PASS | TC_M05 Quản lý Modifier: nhóm tùy chọn, giới hạn min/max, phụ thu không âm
+PASS | TC_M06 Quản lý Khuyến mãi: thêm mã, kiểm tra phần trăm <= 100, ngày hiệu lực
+PASS | TC_M07 Quản lý Nhân viên: thêm nhân viên, kiểm tra trùng mã NV và trùng username
+PASS | TC_M08 Tra cứu lịch sử: lọc theo thời gian, theo ca, theo phương thức
+PASS | TC_M09 Báo cáo doanh thu & món bán chạy & phân bổ phương thức
+PASS | TC_M10 Cầu nối Session: cung cấp phiên hợp lệ và đồng bộ với Cashier
+PASS | TC_M11 Lưu trữ JSON: kiểm tra ghi và đọc file thật
+PASS | TC_M12 Mã ca đã đóng không được tái sử dụng, kể cả khác hoa thường
+PASS | TC_M13 Nhóm bắt buộc phải đủ lựa chọn đang bán, nhóm tùy chọn vẫn được tạm hết
+PASS | TC_M14 Xóa khuyến mãi JSON đúng mã, giữ mã khác và thực đơn
+PASS | TC_M15 Kho JSON không ghi đè mã ca khi tạo mới
+RESULT: 15/15 passed, 0 failed.

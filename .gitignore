@@ -1,0 +1,9 @@
+**/bin/
+**/obj/
+**/artifacts/
+.vs/
+*.user
+*.suo
+TestResults/
+atlas-credentials.env
+/database/backup/*.archive.gz

@@ -1,0 +1,33 @@
+[{
+  "_id": "QL01",
+  "StaffId": "QL01",
+  "FullName": "Nguyễn Ngọc Yến Nhi",
+  "Username": "admin",
+  "Password": "123456",
+  "Role": "Manager",
+  "IsActive": true,
+  "CanSell": true,
+  "CanManageShift": true
+},
+{
+  "_id": "TN01",
+  "StaffId": "TN01",
+  "FullName": "Nguyễn Tuấn Khôi",
+  "Username": "khoi",
+  "Password": "123456",
+  "Role": "Cashier",
+  "IsActive": true,
+  "CanSell": true,
+  "CanManageShift": true
+},
+{
+  "_id": "TN02",
+  "StaffId": "TN02",
+  "FullName": "Phạm Ngọc Thảo Chi",
+  "Username": "chi",
+  "Password": "123456",
+  "Role": "Cashier",
+  "IsActive": true,
+  "CanSell": true,
+  "CanManageShift": false
+}]

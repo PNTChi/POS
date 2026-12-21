@@ -1,0 +1,29 @@
+PASS | IT01 Đọc danh mục Atlas bằng adapter thật | Đọc 80 món qua MongoCatalogStore.
+PASS | IT02 Đăng nhập Manager | Đăng nhập thành công.
+PASS | IT03 Sai mật khẩu và tài khoản khóa | Hai đăng nhập bị từ chối.
+PASS | IT04 Tạo danh mục và chặn trùng | Danh mục được lưu; tên trùng bị chặn.
+PASS | IT05 Thêm sản phẩm đúng quy tắc mã mới | Sản phẩm được lưu và đọc lại đúng.
+PASS | IT06 Chặn mã sản phẩm trùng và giá âm | Trùng mã và giá âm bị chặn.
+PASS | IT07 Sửa món và snapshot ảnh Base64 | Ảnh Base64 và giá đọc lại đúng.
+PASS | IT08 Chặn xóa danh mục còn món | Đã chặn xóa danh mục còn sản phẩm.
+PASS | IT09 Đổi tên danh mục đồng bộ món | Danh mục và món đồng bộ.
+PASS | IT10 Lưu tùy chọn và chặn min/max sai | Tùy chọn lưu đúng; min/max sai bị chặn.
+PASS | IT11 Chặn nhóm bắt buộc không có lựa chọn bán được | Cấu hình bất khả dụng bị từ chối.
+PASS | IT12 Lưu khuyến mãi theo sản phẩm | Khuyến mãi và phạm vi được giữ.
+PASS | IT13 Chặn phần trăm trên 100 | Giá trị 101% bị chặn.
+PASS | IT14 Mở ca và chặn hai ca đồng thời | Ca QA-SHIFT mở; ca thứ hai bị chặn.
+PASS | IT15 Manager chuyển phiên và menu cho Cashier | Cashier nhận đúng ca và danh mục.
+PASS | IT16 Checkout tiền mặt lưu MongoDB | Đã lưu; phải trả 63.000 đ; thừa 37.000 đ.
+PASS | IT17 Gửi lại không tạo đơn trùng | MongoDB vẫn có đúng 1 đơn.
+PASS | IT18 Lịch sử và mapper đọc lại hóa đơn | 1 hóa đơn hợp lệ; đơn giá snapshot 35.000 đ.
+PASS | IT19 Sửa giá không thay hóa đơn cũ | Hóa đơn cũ giữ nguyên giá.
+PASS | IT20 Chuyển khoản cần xác nhận | Chưa xác nhận bị chặn; xác nhận lưu 40.000 đ.
+PASS | IT21 Đối soát tiền mặt và chuyển khoản | Dự kiến 163.000 đ; CK 40.000 đ; lệch 0 đ.
+PASS | IT22 Lịch sử lọc theo ca và phương thức | Đúng 1 đơn chuyển khoản.
+PASS | IT23 Báo cáo tổng doanh thu | 2 đơn; doanh thu 103.000 đ; giảm 7.000 đ.
+PASS | IT24 Chặn Cashier sửa danh mục | Cashier không được sửa danh mục/món.
+PASS | IT25 Đóng ca và khóa phiên Cashier | Ca đóng và phiên bị khóa.
+PASS | IT26 Chặn tái sử dụng mã ca đã đóng | Controller và MongoDB đều chặn mã ca cũ; lịch sử giữ nguyên.
+PASS | IT27 Xóa sản phẩm thực trên MongoDB | Xóa món thành công; giữ 2 hóa đơn.
+PASS | IT28 Xóa khuyến mãi khỏi MongoDB | Đã xóa đúng QA10, giữ nguyên các mã khác.
+Integration complete; isolated DB: Phase6Test_20261110_9ecde3f7
